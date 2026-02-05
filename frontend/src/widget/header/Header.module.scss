@@ -1,0 +1,30 @@
+.navBlock { 
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    a {
+        display: flex;
+        gap: 3px;
+        cursor: pointer;
+    }
+    a:hover {
+            opacity: 0.8;
+        }
+}
+
+.logoText {
+    font-size: 24px;
+    gap: 3px;
+    display: flex;
+}
+
+.container {
+    max-width: 1730px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    
+}
+.active {
+    border-bottom: 1px solid white;
+}
