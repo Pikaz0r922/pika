@@ -34,10 +34,7 @@ export function Header() {
                 <li><ColorModeButton /></li>
             </ul>
         </nav>
-        <Flex    gap={5}>
-            <FaBell />
-            <FaUser />
-        </Flex>
+        
         </Flex>
     </Box>
   )
