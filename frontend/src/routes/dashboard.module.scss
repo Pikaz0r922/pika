@@ -1,15 +1,14 @@
-@import "../variables.scss";
+@use "../variables.scss" as *;
 
 .icon {
     font-size: 28px;
 }
 
  .welcomeTitle{
-    font-size: 32px;
-    font-weight: 500;
+    font-size: $titleSize;
+    font-weight: $titleWeight;
     color: $colorPrimary;
     margin-bottom: 10px;
-    font-weight: 500;
  }
 
  .welcomeSubTitle {
