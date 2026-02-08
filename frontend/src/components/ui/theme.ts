@@ -7,6 +7,8 @@ const config = defineConfig({
         bgLight: { value: "#f1f6fbff" },
         bgDark: { value: "#0f1015" },
         darkBlue: { value:"#181923ff" },
+        darkShadow: { value:"#2a2b34" },
+        lightShadow:{value: "#d3e1ff"},
         brand: {
           "500": { value: "tomato" },
         },
@@ -16,6 +18,9 @@ const config = defineConfig({
       colors: {
         danger: {
           value: { base: "{colors.bgLight}", _dark: "{colors.darkBlue}" },
+        },
+        shadow: {
+          value: { base: "{colors.lightShadow}", _dark: "{colors.darkShadow}" },
         }
       },
     },
