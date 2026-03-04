@@ -1,0 +1,30 @@
+{
+  "name": "expense-tracker",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm run --parallel dev",
+    "build": "pnpm run --parallel build",
+    "start:dev": "pnpm run --parallel start:dev",
+    "lint": "pnpm run --recursive lint",
+    "lint:frontend": "pnpm --filter @expense-tracker/frontend run lint",
+    "lint:backend": "pnpm --filter @expense-tracker/backend run lint",
+    "type-check": "pnpm run --recursive type-check",
+    "dev:backend": "pnpm --filter @expense-tracker/backend run start:dev",
+    "dev:frontend": "pnpm --filter @expense-tracker/frontend run dev",
+    "build:backend": "pnpm --filter @expense-tracker/backend run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^22.10.7",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.46.4"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "npm:rolldown-vite@7.2.5"
+    }
+  }
+}
