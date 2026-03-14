@@ -25,6 +25,9 @@ export class UserService {
       throw new ConflictException('Этот Email уже зарегистрирован');
     }
   }
+  // async findByPassword(pass: string) {
+  //   const result
+  // }
   async create(CreateUserDto: CreateUserDto) {
     const user = await this.prisma.user.create({
       data: CreateUserDto,

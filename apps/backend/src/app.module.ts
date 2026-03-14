@@ -10,6 +10,6 @@ import { PrismaModule } from './prisma/prisma.module';
 @Module({
   controllers: [AppController],
   providers: [AppService],
-  imports: [ExpenseModule, ConfigModule.forRoot(), AuthModule, UserModule, PrismaModule],
+  imports: [ExpenseModule, AuthModule, UserModule, PrismaModule],
 })
 export class AppModule {}
